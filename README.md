@@ -85,6 +85,10 @@ gcloud scheduler jobs create http black-ice-daily \
   --http-method POST
 ```
 
+## Findings
+
+See [findings.md](findings.md) for detailed methodology, results, and limitations.
+
 ## Architecture
 
 ```
