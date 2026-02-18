@@ -1,0 +1,6 @@
+requests
+pandas
+env-canada
+functions-framework
+scikit-learn
+pytest
